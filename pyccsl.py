@@ -4,6 +4,9 @@ pyccsl - Python Claude Code Status Line
 Generates a customizable status line for Claude Code showing performance metrics,
 git status, session information, and cost calculations.
 
+Fetch latest with:
+curl -O https://raw.githubusercontent.com/wolfdenpublishing/pyccsl/main/pyccsl.py
+
 Exit Codes:
     0 - Success
     1 - Configuration/argument error  
